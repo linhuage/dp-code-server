@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="extract">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/vscode/src/vs/base/test/node/zip/fixtures/extract.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
